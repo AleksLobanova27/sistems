@@ -125,6 +125,12 @@
   <ItemGroup>
     <ClCompile Include="система автополива.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AdaptivePID.h" />
+    <ClInclude Include="IrrigationLogic.h" />
+    <ClInclude Include="SensorManager.h" />
+    <ClInclude Include="SoilMoistureModel.h" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
